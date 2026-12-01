@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.studyforge/
+.pytest_cache/
+*.pyc
